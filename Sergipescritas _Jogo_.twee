@@ -1,0 +1,372 @@
+:: StoryTitle
+Sergipescritas (Jogo)
+
+
+:: StoryData
+{
+  "ifid": "5B7537AB-364B-4AF6-9F00-3A1D6FF35A1D",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "start": "🔶CAPÍTULO 1",
+  "tag-colors": {
+    "Biblioteca": "purple",
+    "teste": "blue",
+    "biblioteca": "purple"
+  },
+  "zoom": 1
+}
+
+
+:: Abrir o livro 📙 {"position":"625,525","size":"100,100"}
+''O caderno tremeu nas mãos de Ana quando ela passou por uma página amarelada. Entre rabiscos e anotações, uma frase quase apagada se destacou:''
+
+"O nome dela não deve aparecer. Mulher não deve escrever, não deve ensinar. Queimar-se á nas sombras da história."
+
+Era a voz de um homem que acreditava que o mundo não precisava de suas palavras.
+uma sombra do passado que tentava apaga-lá  _ _ _ _ _    _ _ _ _ ( P, 6)
+
+[[Folhear o Livro 📙->Passagem2]]
+[[Examinar a Forca🦴]]
+
+
+:: Abrir o livro📖 {"position":"900,525","size":"100,100"}
+''ANA LUIZA DECIDE ABRIR O LIVRO''
+
+> Ao abrir o livro é visto uma forca com 9 letras incompletas (  _ _ _ _ _    _ _ _ _  ) e de repente um portal se abre em sua frente, ela cai suavemente - mas não em chão algum, flutuando em um vazio líquido e brilhante, como se estivesse dentro do próprio tempo.
+
+De repente, uma voz feminina ecoa pelo espaço:
+''"Ana, quem deseja lembrar precisa caminhar pelo passado. Cada rua, cada história, cada palavra que escrevi guarda um segredo que só você pode encontrar."''
+
+De repente Ana se encontra em uma biblioteca na cidade de ESTÂNCIA com um livro em suas mãos. Ao olhar pro livro nota-se que o ~~nome da escritora~~ está apagado, como se alguém quisesse apagar a história dela.
+
+[[Abrir o livro 📙]]
+[[Olhar ao redor👀]]
+
+
+:: Como o governo reagiu as denúncias da escritora🏛️ {"position":"1275,425","size":"100,100"}
+''PROCESSO JUDICIAL''
+
+Foi emitido um processo judicial contra A L I _ A    P _ I _
+
+Demonstrando seu impacto social e revolucionário contra os regimes políticos que ofuscavam a mulher e o direito de fala dentro de uma sociedade. (N, 4)
+
+[[Examinar a Forca 🦴->Passagem9]]
+
+
+:: Concluir🌿 {"position":"1650,950","size":"100,100"}
+''Ana reflete e compreende, observa ao seu redor.
+''
+O silêncio da biblioteca é agora pleno, mas diferente.
+É um silêncio carregado de reconhecimento, de justiça poética.
+
+As páginas antigas não estão mais apagadas; cada palavra brilha como testemunho de coragem e resistência.
+
+[[Encerramento☑️]]
+
+
+
+:: Dar voz ás mulheres e registrar a memória nordestina ♦️ {"position":"1150,150","size":"100,100"}
+O LIVRO ENTÃO, RESPONDE:
+
+Sim… Você percebeu. Ela escrevia para dar voz às mulheres, para preservar a memória do Nordeste e mostrar que cada vida tem valor.
+
+Cada palavra carregava resistência, e cada história era uma chama que se recusava a apagar-se (L, 2) (A, 5)
+
+[[Folhear o Livro 📙->Passagem8]]
+[[Examinar a Forca 🦴->Passagem7]]
+
+
+
+:: Encerramento☑️ {"position":"1650,1075","size":"100,100"}
+(align:"<==")+(box:"=XX=")[Créditos do Projeto – 2025
+
+Equipe:
+
+Professora: Renata
+
+Alunos: Luan, Thiago, Maria Clara
+
+Funções do Projeto:
+
+Design de Personagens: Maria Clara
+
+Desenvolvimento da História: Thiago
+
+Adaptação para o Twine: Luan
+
+Gerente do Projeto: Renata
+
+Metodologia: Twine, imagens externas, desenhos
+
+Organização do Projeto: Renata, Luan, Maria Clara, Thiago
+
+Obrigado por percorrer este universo de memórias e descobertas.
+Ao conhecer a história de Alina Paim, você não apenas resolveu um mistério, mas também aprendeu sobre coragem, resistência e a importância de lembrar e valorizar vozes que insistem em ecoar através do tempo.]
+
+
+:: Examinar a Forca🦴 {"position":"500,650","size":"100,100"}
+''FORCA'':
+
+_ _ _ _ _   P _ _ _ 
+
+(P, 6) 
+
+[[Folhear o Livro📙->Passagem2]]
+
+
+:: Obras da autora📚 {"position":"1400,425","size":"100,100"}
+''LIVROS ESCRITOS POR (       A L I _ A      P _ I _       )
+''
+
+A Sombra do Patriarca: Romance ambientada no meio rural nordestino, aborda o poder despótico do latifúndio, opressão social e dominação patriarcal
+refletindo a luta contra injustiças regionais e de gênero
+
+A Hora Próxima: Critica a estrutura social injusta, explora a consiência de classe, mobilização operária e os conflitos de uma sociedade em transformação
+
+Sol do Meio-Dia: Foca na vida de uma mulher nordestina, professora, e aborda temáticas de classe, gênero, pobreza, luta por dignidade e lugar da mulher na sociedade
+
+A correnteza: Aborda a vida de uma mulher mais velha, suas dores, solidão, introspecção, busca de sentido e resiliência, um reflexo da maturidade da autora e de seus questionamentos sociais e existenciais.
+
+
+:: Olhar ao redor👀 {"position":"675,650","size":"100,100"}
+A biblioteca exalava um silêncio acolhedor, perfumado por páginas antigas e papel novo. A luz suave das janelas desenhava traços dourados no ar, onde pequenas partículas
+
+pareciam flutuar como memórias,
+ o local estava vazio... ''Ana se sentia pronta para enfim, abrir o livro.''
+
+[[Abrir o livro 📙]] 
+
+
+:: Passagem1 {"position":"900,750","size":"100,100"}
+''RESPOSTA DA BIBLIOTECÁRIA:
+''
+Bibliotecária: Bem, não era pra esse livro ser encontrado, ele foi perdido á muito tempo por motivos que não posso explicar... e caso você deseje abri-lo será por sua conta em risco...
+
+[[Abrir o livro📖]] 
+
+
+:: Passagem10 {"position":"1650,825","size":"100,100"}
+''Sou Alina Paim.
+''
+
+Mulher, nordestina, escritora… Uma voz que insistiu em ecoar, mesmo quando tentaram apagá-la.
+
+Cada história que escrevi, cada personagem que ganhou vida, foi um ato de resistência contra o machismo, a desigualdade e o esquecimento
+
+O silêncio da biblioteca é agora pleno, mas diferente.
+É um silêncio carregado de reconhecimento, de justiça poética. As páginas antigas não estão mais apagadas; cada palavra brilha como testemunho de coragem e resistência
+
+[[Concluir🌿]]
+
+
+
+
+:: Passagem11 {"position":"1675,650","size":"100,100"}
+''Forca:
+A L I N A     P A I M''
+
+[[Folhear 📙->Passagem10]]
+
+
+
+:: Passagem2 {"position":"475,375","size":"100,100"}
+''Ao virar a página, é visto uma escrita desbotada que insistia em aparecer, como se tivesse vida própria, sussurando:''
+
+" Não conseguirás me apagar. Minhas palavras resistem. Quem tenta me silenciar apenas fortalece meu eco." (A, 1)
+
+[[Folhear o Livro📙->Passagem3]]
+[[Examinar a Forca🦴->Passagem4]]
+
+
+:: Passagem3 {"position":"325,225","size":"100,100"}
+''HÁ UMA FRASE EM DESTAQUE NO LIVRO, CHAMANDO A ATENÇÃO DE ANA...''
+
+livro: Cada objeto e local guarda uma parte da memória. Pronuncie o lugar certo, atravesse o portal e descubra-o...
+
+Juntos, revelarão quem é a escritora que precisa ser lembrada, busque seu local de nascimento.	
+
+[[Pronunciar Itabaiana 🏞️]]
+[[Pronunciar Aracaju🌉]]
+[[Pronunciar Estância🌄]]
+
+
+:: Passagem4 {"position":"300,425","size":"100,100"}
+''Forca:''
+
+A _ _ _ _    P _ _ _
+(P, 6)
+(A, 1)
+
+[[Folhear o Livro📙->Passagem3]]
+
+
+
+:: Passagem5 {"position":"800,50","size":"100,100"}
+''AO PASSAR O VERSO DA FOLHA, NOTA-SE UM QUESTIONAMENTO DO LIVRO...
+''
+Diga-me, quem era a escritora que suas mãos agora conhecem?
+Pense bem… O que ela realmente buscava com cada página escrita, cada história contada?
+
+Seria apenas aplauso, reconhecimento passageiro, ou havia algo mais profundo, escondido entre linhas e entre objetos que a memória guardou?
+
+Seus textos carregam vida, resistência e segredos de um tempo que muitos tentaram esquecer. Agora, cabe a você descobrir a verdade."
+
+[[Procurar apenas fama e reconhecimento🌐 ]]
+[[Dar voz ás mulheres e registrar a memória nordestina ♦️]]
+
+
+:: Passagem6 {"position":"800,200","size":"100,100"}
+''FORCA''
+
+A _ I _ _         P _ I _
+
+(A, 1)
+(I, 3)
+(P, 6)
+(I, 8)
+
+[[Folhear o Livro 📙->Passagem5]]
+
+
+:: Passagem7 {"position":"1300,125","size":"100,100"}
+''FORCA''
+
+A L I _ A      P _ I _
+
+(A, 1)
+(L, 2)
+(I, 3)
+(A, 5)
+(P, 6)
+(I, 8)
+
+[[Folhear o Livro 📙->Passagem8]]
+
+
+:: Passagem8 {"position":"1275,300","size":"100,100"}
+''Ao folhear a página percebe-se que palavras começam a formar um texto no próprio livro, desejando que você reflita suas dúvidas.''
+
+Você está entendendo o que está ocorrendo, não é? a busca pela censura diante do machismo, o que você deseja averiguar?
+
+[[Como o governo reagiu as denúncias da escritora🏛️]]
+[[Obras da autora📚]]
+
+
+
+
+:: Passagem9 {"position":"1400,650","size":"100,100"}
+''FORCA''
+
+A L I N A    P _ I _
+
+(A, 1)
+(L, 2)
+(I, 3)
+(N, 4)
+(A, 5)
+(P, 6)
+(I, 8)
+
+[[Seguir✨]]
+
+
+:: Procurar apenas fama e reconhecimento🌐\  {"position":"925,175","size":"100,100"}
+Não é isso… Ela não escrevia para aplausos ou prêmios.
+Cada frase, cada gesto literário, era um ato de resistência, um esforço para que vidas, lembranças e vozes esquecidas não se perdessem no tempo.
+
+Se estiver preparada, me conte a resposta correta!
+
+
+:: Procurar quem perdeu❓ {"position":"1025,525","size":"100,100"}
+''--> ANA DECIDE DIALOGAR COM A BIBLIOTECÁRIA'''
+
+Ana: “Moça… alguém perdeu isso aqui?”
+Bibliotecária: (ergue os olhos) “O quê…?”
+Ana: “Esse caderno. Estava atrás de uma estante.”
+Bibliotecária: (empalidece) “Onde exatamente você encontrou isso?”
+
+[[Estava atrás de uma velha estante 🍂->Passagem1]]
+[[Por que tanta surpresa por um livro? ❔->Passagem1]]
+
+
+:: Pronunciar Aracaju🌉 {"position":"425,50","size":"100,100"}
+''ANA PRONUNCIA: ARACAJU!!''
+
+Ana é enviada para Aracaju:
+
+Uma cidade bonita de um ambiente agradável, entretanto, ao olhar ao redor nota-se que não trás informações úteis sobre a escritora.
+
+
+:: Pronunciar Estância🌄 {"position":"625,150","size":"100,100"}
+''Resposta correta (I, 3) (I, 8)''
+
+Nascida em Estância na no final de 1919, por ser mulher e escritóra passou por muitas dificuldades em sua vida, independente de tais problemas, publicou seu primeiro livro em 1955: "A Estrada da Liberdade"
+
+Ao decorrer dos anos decidiu lidar com temas políticos e sociais críticos, o que era considerado arriscado para uma época como aquela, tornando-se assim, a escritora sergipana que revolucionou o direito das mulheres no estado.
+
+[[Folhear o Livro 📙->Passagem5]]
+[[Examinar a Forca 🦴->Passagem6]]
+
+
+:: Pronunciar Itabaiana 🏞️ {"position":"275,50","size":"100,100"}
+''ANA PRONUNCIA: ITABAIANA!!''
+
+Ana é enviada para Itabaiana:
+
+Uma cidade bonita de um ambiente agradável, entretanto, ao olhar ao redor nota-se que não trás informações úteis sobre a escritora.
+
+
+
+:: Seguir✨ {"position":"1525,775","size":"100,100"}
+''O livro te envia de volta a biblioteca que Ana estava quando tudo começou... e te explica:
+''
+
+Você conseguiu, Ana… Cada objeto, cada fragmento, cada memória reunida finalmente revelou quem eu sou.
+
+Não apenas letras em uma forca, mas uma vida inteira que resistiu ao tempo, ao silêncio e à injustiça.
+
+(A, 7) (M, 9)
+
+
+[[Folhear 📙->Passagem10]]
+[[Examinar a Forca 🦴->Passagem11]]
+
+
+
+
+:: 🔶CAPÍTULO 1 [biblioteca] {"position":"900,400","size":"100,100"}
+''🔶 CAPÍTULO 1 – O ENCONTRO
+''
+A escola estava quase vazia quando a última aula terminou.
+Ana Luiza decidiu ir até a biblioteca, como fazia às vezes para fugir da bagunça do pátio.
+
+A tempestade que se aproximava deixava a sala com um cheiro de papel molhado e poeira antiga.
+
+Enquanto organizava uma estante antiga — a mesma que ninguém mexia há anos — um livro grande caiu no chão… e atrás dele havia algo:
+
+Um caderno marrom, velho, com bordas dobradas e um cordão enrolado em torno da capa.
+
+Ela o pegou.
+
+Era estranho… parecia leve demais. E quente.
+
+Na capa, escrito à mão:
+
+“Para quem desejar lembrar.”
+
+E abaixo, quase apagado:
+
+“Sergipe.”
+
+[[Abrir o livro📖]]
+[[Procurar quem perdeu❓]]
+
+
+
+
+:: StoryStylesheet [stylesheet]
+tw-story[tags~="biblioteca"] {
+ background-image:url("https://i.imgur.com/MPSKRXB.png");
+ background-size:cover;
+}
+
